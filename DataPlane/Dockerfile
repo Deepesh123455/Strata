@@ -23,7 +23,7 @@
 # We build ON the native builder platform ($BUILDPLATFORM) and cross-compile to
 # the requested target ($TARGETOS/$TARGETARCH) — far faster than QEMU-emulating
 # the whole toolchain.
-FROM --platform=$BUILDPLATFORM golang:1.26-alpine AS build
+FROM --platform=$BUILDPLATFORM golang:1.27-alpine AS build
 
 # Provided automatically by buildx for cross-compilation.
 ARG TARGETOS
